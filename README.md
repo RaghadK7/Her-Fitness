@@ -85,14 +85,16 @@ A modern, responsive fitness website designed specifically for women, featuring 
 
 ### **Activity Color Coding**
 
-- 🏊 Swimming: Blue (`#4FC3F7`)
-- 🧘 Yoga: Green (`#81C784`)
-- 🏃 Pilates: Purple (`#BA68C8`)
-- 💃 Dance: Orange (`#FFB74D`)
-- ❤️ Cardio: Red (`#E57373`)
-- 🚴 Cycling: Light Blue (`#64B5F6`)
-- 💪 Strength: Brown (`#8D6E63`)
-- 😴 Rest: Light Green (`#A5D6A7`)
+- 🏊 Swimming: Purple-Blue (`linear-gradient(135deg, #b19cd9, #9c88c4)`)
+- 🧘 Yoga: Soft Purple (`linear-gradient(135deg, #dda0dd, #c8a2c8)`)
+- 🏃 Pilates: Lavender (`linear-gradient(135deg, #cc99cc, #b399b3)`)
+- 💃 Dance: Rose Purple (`linear-gradient(135deg, #e6b3e6, #d1a3d1)`)
+- ❤️ Cardio: Mauve (`linear-gradient(135deg, #d8b2d8, #c299c2)`)
+- 🚴 Cycling: Lilac (`linear-gradient(135deg, #c9a6c9, #b596b5)`)
+- 💪 Strength: Dusty Purple (`linear-gradient(135deg, #b8a9b8, #a599a5)`)
+- 😴 Rest: Pale Lavender (`linear-gradient(135deg, #e8d5e8, #d6c3d6)`)
+- 🧘 Stretching: Light Purple (`linear-gradient(135deg, #f2e6f2, #e0d0e0)`)
+- 🧘 Meditation: Deep Lavender (`linear-gradient(135deg, #d4b3d4, #c2a0c2)`)
 
 ## 📱 **Responsive Design**
 
