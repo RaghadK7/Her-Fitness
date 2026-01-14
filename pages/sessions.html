@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/tablestyle.css" />
+    <title>Her Fitness</title>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__logo">
+        <a href="../index.html"
+          ><img src="../images/fitness.png" alt="logo"
+        /></a>
+      </div>
+      <ul class="nav__links">
+        <li class="link"><a href="../index.html">Home</a></li>
+        <li class="link"><a href="classes.html">Classes</a></li>
+        <li class="link"><a href="sessions.html">Sessions</a></li>
+        <li class="link"><a href="TR.html">Coaches</a></li>
+        <li class="link"><a href="Shop.html">Shop</a></li>
+        <li class="link"><a href="about.html">About</a></li>
+      </ul>
+      <button onclick="login()" class="btn">Log In</button>
+    </nav>
+
+    <div class="center-table">
+      <h2 class="section__header">Weekly Fitness Schedule</h2>
+      <table id="sessions">
+        <thead>
+          <tr>
+            <th colspan="8">Session Timetable</th>
+          </tr>
+          <tr class="time-header">
+            <td><b>Time</b></td>
+            <td><b>Saturday</b></td>
+            <td><b>Sunday</b></td>
+            <td><b>Monday</b></td>
+            <td><b>Tuesday</b></td>
+            <td><b>Wednesday</b></td>
+            <td><b>Thursday</b></td>
+            <td><b>Friday</b></td>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="time-slot">6:00-7:00</td>
+            <td class="swimming">Swimming</td>
+            <td class="yoga">Yoga</td>
+            <td class="pilates">Pilates</td>
+            <td class="dance">Dance</td>
+            <td class="cardio">Cardio</td>
+            <td class="cycle">Cycling</td>
+            <td class="rest">Rest</td>
+          </tr>
+          <tr>
+            <td class="time-slot">8:00-10:00</td>
+            <td class="pilates">Pilates</td>
+            <td class="cardio">Cardio</td>
+            <td class="yoga">Yoga</td>
+            <td class="swimming">Swimming</td>
+            <td class="dance">Dance</td>
+            <td class="cycle">Cycling</td>
+            <td class="strength">Strength</td>
+          </tr>
+          <tr>
+            <td class="time-slot">10:30-12:00</td>
+            <td class="dance">Zumba</td>
+            <td class="swimming">Swimming</td>
+            <td class="cardio">HIIT</td>
+            <td class="pilates">Pilates</td>
+            <td class="yoga">Yoga</td>
+            <td class="strength">Weight Training</td>
+            <td class="cycle">Cycling</td>
+          </tr>
+          <tr>
+            <td class="time-slot">12:30-13:30</td>
+            <td class="yoga">Yoga Flow</td>
+            <td class="dance">Dance Cardio</td>
+            <td class="swimming">Aqua Aerobics</td>
+            <td class="cardio">CrossFit</td>
+            <td class="pilates">Core Pilates</td>
+            <td class="rest">Lunch Break</td>
+            <td class="stretching">Stretching</td>
+          </tr>
+          <tr>
+            <td class="time-slot">14:00-15:30</td>
+            <td class="strength">Bodybuilding</td>
+            <td class="cycle">Spin Class</td>
+            <td class="dance">Ballet Fitness</td>
+            <td class="yoga">Power Yoga</td>
+            <td class="swimming">Swimming</td>
+            <td class="cardio">Aerobics</td>
+            <td class="pilates">Pilates</td>
+          </tr>
+          <tr>
+            <td class="time-slot">16:00-17:30</td>
+            <td class="cardio">Kickboxing</td>
+            <td class="pilates">Mat Pilates</td>
+            <td class="strength">Functional Training</td>
+            <td class="cycle">Indoor Cycling</td>
+            <td class="dance">Hip Hop Dance</td>
+            <td class="swimming">Water Fitness</td>
+            <td class="yoga">Hatha Yoga</td>
+          </tr>
+          <tr>
+            <td class="time-slot">17:30-19:00</td>
+            <td class="cycle">Evening Cycling</td>
+            <td class="cardio">Interval Training</td>
+            <td class="dance">Contemporary Dance</td>
+            <td class="strength">Circuit Training</td>
+            <td class="swimming">Swimming Laps</td>
+            <td class="yoga">Vinyasa Yoga</td>
+            <td class="pilates">Reformer Pilates</td>
+          </tr>
+          <tr>
+            <td class="time-slot">19:00-20:30</td>
+            <td class="yoga">Evening Yoga</td>
+            <td class="strength">Power Lifting</td>
+            <td class="cycle">Night Ride</td>
+            <td class="dance">Salsa Dance</td>
+            <td class="cardio">Boot Camp</td>
+            <td class="pilates">Deep Stretch</td>
+            <td class="meditation">Meditation</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer class="section__container footer__container">
+      <span class="bg__blur"></span>
+      <span class="bg__blur footer__blur"></span>
+      <div class="footer__col">
+        <div class="footer__logo">
+          <img src="../images/fitness.png" alt="logo" />
+        </div>
+        <p>
+          Initiate your journey towards a healthier and stronger version of
+          yourself with our unparalleled pricing plans. Join us in sweating,
+          achieving, and conquering together!
+        </p>
+        <div class="footer__socials">
+          <a href="https://www.facebook.com/"
+            ><i class="ri-facebook-fill"></i
+          ></a>
+          <a href="https://www.instagram.com/"
+            ><i class="ri-instagram-line"></i
+          ></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <a href="contact.html">Contact Us</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="BMI.HTML">BMI Calculator</a>
+      </div>
+      <div class="footer__col">
+        <h4>Copyright</h4>
+        <p>© 2023 Raghad ALwazir. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      function login() {
+        window.location.href = "login.html";
+      }
+    </script>
+  </body>
+</html>

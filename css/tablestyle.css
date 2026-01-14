@@ -1,0 +1,178 @@
+/*----Table-specific styles only-----*/
+
+.section__header {
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--secondary-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.center-table {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow-x: auto;
+  padding: 2rem;
+}
+
+table {
+  max-width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th,
+td {
+  border: 2px solid #8e4ba8;
+  padding: 12px 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+th {
+  background: linear-gradient(135deg, #c8a2c8, #9b59b6);
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.time-header td {
+  background: linear-gradient(135deg, #e8d5e8, #d1b3e8);
+  color: #663399;
+  font-weight: 600;
+}
+
+.time-slot {
+  background: linear-gradient(135deg, #f3e5f5, #e1bee7);
+  color: #663399;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+/* Activity type colors - Feminine purple palette */
+.swimming {
+  background: linear-gradient(135deg, #b19cd9, #9c88c4);
+  color: white;
+}
+
+.yoga {
+  background: linear-gradient(135deg, #dda0dd, #c8a2c8);
+  color: white;
+}
+
+.pilates {
+  background: linear-gradient(135deg, #cc99cc, #b399b3);
+  color: white;
+}
+
+.dance {
+  background: linear-gradient(135deg, #e6b3e6, #d1a3d1);
+  color: white;
+}
+
+.cardio {
+  background: linear-gradient(135deg, #d8b2d8, #c299c2);
+  color: white;
+}
+
+.cycle {
+  background: linear-gradient(135deg, #c9a6c9, #b596b5);
+  color: white;
+}
+
+.strength {
+  background: linear-gradient(135deg, #b8a9b8, #a599a5);
+  color: white;
+}
+
+.rest {
+  background: linear-gradient(135deg, #e8d5e8, #d6c3d6);
+  color: #663399;
+}
+
+.stretching {
+  background: linear-gradient(135deg, #f2e6f2, #e0d0e0);
+  color: #663399;
+}
+
+.meditation {
+  background: linear-gradient(135deg, #d4b3d4, #c2a0c2);
+  color: white;
+}
+
+/* Hover effects */
+td:hover:not(.time-slot):not(.time-header td) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .center-table {
+    padding: 1rem;
+  }
+
+  th,
+  td {
+    padding: 8px 4px;
+    font-size: 0.8rem;
+  }
+
+  .section__header {
+    font-size: 2rem;
+  }
+}
+
+.button {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  margin-left: 20px;
+  padding: 9px 25px;
+  background: linear-gradient(135deg, #c8a2c8, #9b59b6);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease 0s;
+  font-weight: 500;
+  font-size: 16px;
+  font-family: "Montserrat", sans-serif;
+  .product-box {
+    width: 48%;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-box {
+    width: 100%;
+    float: none;
+  }
+
+  .center-table {
+    padding: 1rem;
+  }
+
+  th,
+  td {
+    padding: 8px 4px;
+    font-size: 0.8rem;
+  }
+
+  .section__header {
+    font-size: 2rem;
+  }
+}

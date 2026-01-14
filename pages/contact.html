@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>Her Fitness</title>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__logo">
+        <a href="../index.html"
+          ><img src="../images/fitness.png" alt="logo"
+        /></a>
+      </div>
+      <ul class="nav__links">
+        <li class="link"><a href="../index.html">Home</a></li>
+        <li class="link"><a href="classes.html">Classes</a></li>
+        <li class="link"><a href="sessions.html">Sessions</a></li>
+        <li class="link"><a href="TR.html">Coaches</a></li>
+        <li class="link"><a href="Shop.html">Shop</a></li>
+        <li class="link"><a href="about.html">About</a></li>
+      </ul>
+      <button onclick="login()" class="btn">Log In</button>
+    </nav>
+
+    <div class="container">
+      <form action="action_page.php">
+        <label for="fname">First Name</label>
+        <input
+          type="text"
+          id="fname"
+          name="firstname"
+          placeholder="Your name.."
+        />
+
+        <label for="lname">Last Name</label>
+        <input
+          type="text"
+          id="lname"
+          name="lastname"
+          placeholder="Your last name.."
+        />
+
+        <label for="country">Country</label>
+        <select id="country" name="country">
+          <option value="Saudi">Saudi Arabia</option>
+          <option value="Turkye">Turkye</option>
+          <option value="United Arab Emirates">United Arab Emirates</option>
+          <option value="Oman">Omaan</option>
+          <option value="qatar">Qatar</option>
+        </select>
+
+        <label for="subject">Subject</label>
+        <textarea
+          id="subject"
+          name="subject"
+          placeholder="Write something.."
+          style="height: 200px"
+        ></textarea>
+
+        <input type="submit" value="Submit" />
+      </form>
+    </div>
+
+    <footer class="section__container footer__container">
+      <span class="bg__blur"></span>
+      <span class="bg__blur footer__blur"></span>
+      <div class="footer__col">
+        <div class="footer__logo">
+          <img src="../images/fitness.png" alt="logo" />
+        </div>
+        <p>
+          Initiate your journey towards a healthier and stronger version of
+          yourself with our unparalleled pricing plans. Join us in sweating,
+          achieving, and conquering together!
+        </p>
+        <div class="footer__socials">
+          <a href="https://www.facebook.com/"
+            ><i class="ri-facebook-fill"></i
+          ></a>
+          <a href="https://www.instagram.com/"
+            ><i class="ri-instagram-line"></i
+          ></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <a href="contact.html">Contact Us</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="BMI.HTML">BMI Calculator</a>
+      </div>
+      <div class="footer__col">
+        <h4>Copyright</h4>
+        <p>© 2023 Raghad ALwazir. All rights reserved.</p>
+      </div>
+    </footer>
+    <div class="footer__bar"></div>
+  </body>
+</html>

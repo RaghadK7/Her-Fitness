@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/Lstyle.css">
+    <title>Register</title>
+</head>
+<body>
+
+    <nav>
+        <div class="nav__logo">
+          <a href="login.html"><img src="../images/fitness.png" alt="logo" /></a>
+        </div>
+        <ul class="nav__links">
+            <li class="link"><a href="../index.html">Home</a></li>
+            <li class="link"><a href="classes.html">Classes</a></li>
+            <li class="link"><a href="sessions.html">sessions</a></li>
+            <li class="link"><a href="TR.html">Coaches</a></li>
+            <li class="link"><a href="Shop.html">Shop</a></li>
+            <li class="link"><a href="about.html">About</a></li>
+          
+        </ul>
+        <button onclick="login()" class="btn">Log In</button>
+      </nav>
+      
+      <div class="container">
+        <div class="box form-box">
+         <header>Sign Up</header>
+            <form action="index.html" onsubmit="return validateForm()">
+                <div class="field input">
+                    <label for="username">Username</label>
+                    <input type="text" name="username" id="username" autocomplete="off" required>
+                </div>
+                <div class="field input">
+                    <label for="email">Email</label>
+                    <input type="text" name="email" id="email" autocomplete="off" required>
+                </div>
+
+                <div class="field input">
+                    <label for="age">Age</label>
+                    <input type="number" name="age" id="age" autocomplete="off" required>
+                </div>
+                <div class="field input">
+                    <label for="password">Password</label>
+                    <input type="password" name="password" id="password" autocomplete="off" required>
+                </div>
+
+                <div class="field">
+                    
+                    <input type="submit" class="btn" name="submit" value="Register" required>
+                </div>
+                <div class="links">
+                    Already a member? <a href="LOGIN.html">Sign In</a>
+                </div>
+            </form>
+        </div>
+        
+      </div>
+      <script src="../js/validation.js"></script>
+</body>
+</html>
